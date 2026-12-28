@@ -12,17 +12,17 @@
 
 The **Vulgata Bethlemitica** updates the **Sixto-Clementine Vulgate (1592)** following the same critical method described in the *Praenotanda* of the *Nova Vulgata*, while supporting every reading exclusively with **public-domain or open-license sources** (without copying the copyrighted Latin text of the *Nova Vulgata*).
 
-* **Foundation for vernacular translations:** In addition to serving as the base text for the Brazilian project [**A Vernácula**](https://github.com/), it provides a single, free Latin text that any publisher or translation team can use to translate the Bible according to the criteria recommended by the Church — whether for free, independent study and private-reading initiatives, or to subsequently submit their edition to seek an official *Imprimatur* (which is highly recommended and indispensable for any public use in the Church).
+* **Foundation for vernacular translations:** In addition to serving as the base text for the Brazilian project **A Vernácula**, it provides a single, free Latin text that any publisher or translation team can use to translate the Bible according to the criteria recommended by the Church — whether for free, independent study and private-reading initiatives, or to subsequently submit their edition to seek an official *Imprimatur* (which is highly recommended and indispensable for any public use in the Church).
 
-* **For the full methodology, book-by-book rules, audit tables, and academic references:** read the founding document [**`Project-Vulgata-Bethlemitica.en.md`**](./projeto_vulgata_bethlemitica.md).
+* **For the full methodology, book-by-book rules, audit tables, and academic references:** read the founding document [**`Project-Vulgata-Bethlemitica.en.md`**](./Project-Vulgata-Bethlemitica.en.md).
 
 
 ## Primary Sources
 
 | Role | Free / Open Source |
 | --- | --- |
-| **Base Latin** | Sixto-Clementine Vulgate (1592) — *VulSearch* transcription *(license pending confirmation)*; Oxford Vulgate (1911) support in the NT |
-| **Old Latin (*Vetus Latina*)** | Sabatier (1743) and Peyron (1824) |
+| **Base Latin** | Sixto-Clementine Vulgate (1592) — *VulSearch* transcription (public domain); Oxford Vulgate (1911) support in the NT |
+| **Old Latin (*Vetus Latina*)** | Sabatier (1743) and Peyron (1824), once obtained |
 | **Hebrew and Aramaic** | Leningrad Codex (1008) via UXLC (`tanach.us`) |
 | **Septuagint and Deuterocanonicals** | Swete via OpenLXX (CC0) |
 | **Greek New Testament** | Westcott-Hort (1881), Tischendorf (8th ed.), and [SBLGNT (2010)](https://github.com/LogosBible/SBLGNT) (CC BY 4.0) |
@@ -47,7 +47,9 @@ You can help by opening an *Issue* or *Pull Request* according to your expertise
 
 ## License and Credits
 
-The text of the **Vulgata Bethlemitica** is licensed under [**Creative Commons Attribution 4.0 International (CC BY 4.0)**](https://creativecommons.org/licenses/by/4.0/). You are free to copy, distribute, translate, and adapt the text, provided you give appropriate credit and indicate changes (modified versions must use a different name). *(The restriction against liturgical, catechetical, and pastoral use is a disciplinary guideline in respect for Canon 825 §1, not a legal restriction added to the license.)*
+The project's own work is licensed under [**Creative Commons Attribution 4.0 International (CC BY 4.0)**](https://creativecommons.org/licenses/by/4.0/): the corrections we wrote, the notes, the audit tables, and the arrangement. The license does not apply to the ancient texts in the public domain, which remain free for everyone. You are free to copy, distribute, translate, and adapt the text, provided you give appropriate credit and indicate changes (modified versions must use a different name). *(The restriction against liturgical, catechetical, and pastoral use is a disciplinary guideline in respect for Canon 825 §1, not a legal restriction added to the license.)*
+
+**Base Latin:** *Biblia Sacra juxta Vulgatam Clementinam*, electronic edition by Michael Tweedale and collaborators (London, 2005), [placed in the public domain by its editor](https://tohdee.github.io/Ynnn-Src/Y401-Vlg.pdf). The project modified the text; every change is recorded in the audit tables.
 
 **Mandatory SBLGNT attribution:**
 
