@@ -10,7 +10,7 @@ Obrigado por ajudar! Nada entra no texto sem a aprovação do responsável pelo 
 
 Não é preciso conhecer o GitHub, só ter uma conta gratuita.
 
-1. Abra uma [nova *Issue*](https://github.com/vulgata-bethlemitica/vulgata-bethlemitica/issues/new).
+1. Abra uma [nova *Issue*](https://github.com/vulgatabethlemitica/vulgatabethlemitica.github.io/issues/new).
 2. No título, escreva o versículo, como `Mc 1,43`.
 3. No texto, copie este modelo:
 
@@ -43,7 +43,7 @@ Thank you for helping! Nothing enters the text without the approval of the perso
 
 You do not need to know GitHub, only to have a free account.
 
-1. Open a [new *Issue*](https://github.com/vulgata-bethlemitica/vulgata-bethlemitica/issues/new).
+1. Open a [new *Issue*](https://github.com/vulgatabethlemitica/vulgatabethlemitica.github.io/issues/new).
 2. In the title, write the verse, such as `Mk 1:43`.
 3. In the text, copy this template:
 

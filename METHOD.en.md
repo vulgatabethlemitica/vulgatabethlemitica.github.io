@@ -497,7 +497,7 @@ The numbers of each book are in the [New Testament report](./nt/REPORT.en.md) an
 
 ## How to propose a correction
 
-The step-by-step guide, by *Issue* or *Pull Request*, is in [`CONTRIBUTING.md`](./CONTRIBUTING.md#english). The simplest way: open an [*Issue*](https://github.com/vulgata-bethlemitica/vulgata-bethlemitica/issues/new) with the reference in the title. You may write in Portuguese, English, or Italian. A template:
+The step-by-step guide, by *Issue* or *Pull Request*, is in [`CONTRIBUTING.md`](./CONTRIBUTING.md#english). The simplest way: open an [*Issue*](https://github.com/vulgatabethlemitica/vulgatabethlemitica.github.io/issues/new) with the reference in the title. You may write in Portuguese, English, or Italian. A template:
 
 ```
 Title: Mk 1:43

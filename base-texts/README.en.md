@@ -165,7 +165,7 @@ grep '^job,.*,13,28,' base-texts/greek-septuagint-swete.csv
 - **If you find a typing error in the Clementine:** open an *Issue* with the reference and the right word.
 - **If you read Greek:** review `greek-daniel-theodotion-swete.csv`. The page columns say where to check in volume 3 of Swete.
 - **If you read Latin:** reread Sabatier against the images, using the page numbers in the text.
-- **If you want to add a source:** open an [*Issue*](https://github.com/vulgata-bethlemitica/vulgata-bethlemitica/issues/new) with the link and the license before sending the file.
+- **If you want to add a source:** open an [*Issue*](https://github.com/vulgatabethlemitica/vulgatabethlemitica.github.io/issues/new) with the link and the license before sending the file.
 
 ## Licenses and credits
 

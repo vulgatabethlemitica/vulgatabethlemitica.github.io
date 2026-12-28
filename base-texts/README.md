@@ -163,7 +163,7 @@ grep '^job,.*,13,28,' base-texts/greek-septuagint-swete.csv
 - **Se você achar um erro de digitação na Clementina:** abra uma *Issue* com a referência e a palavra certa.
 - **Quem lê grego:** revisar `greek-daniel-theodotion-swete.csv`. As colunas de página dizem onde conferir no volume 3 de Swete.
 - **Quem lê latim:** reler Sabatier nas imagens, a partir dos números de página que estão no texto.
-- **Quem quiser acrescentar uma fonte:** abra uma [*Issue*](https://github.com/vulgata-bethlemitica/vulgata-bethlemitica/issues/new) com o link e a licença antes de enviar o arquivo.
+- **Quem quiser acrescentar uma fonte:** abra uma [*Issue*](https://github.com/vulgatabethlemitica/vulgatabethlemitica.github.io/issues/new) com o link e a licença antes de enviar o arquivo.
 
 ## Licenças e créditos
 

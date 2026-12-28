@@ -495,7 +495,7 @@ Os números de cada livro estão no [relatório do Novo Testamento](./nt/RELATOR
 
 ## Como propor uma correção
 
-O passo a passo, por *Issue* ou *Pull Request*, está em [`CONTRIBUTING.md`](./CONTRIBUTING.md). O mais simples: abra uma [*Issue*](https://github.com/vulgata-bethlemitica/vulgata-bethlemitica/issues/new) com a referência no título. Pode escrever em português, inglês ou italiano. Um modelo:
+O passo a passo, por *Issue* ou *Pull Request*, está em [`CONTRIBUTING.md`](./CONTRIBUTING.md). O mais simples: abra uma [*Issue*](https://github.com/vulgatabethlemitica/vulgatabethlemitica.github.io/issues/new) com a referência no título. Pode escrever em português, inglês ou italiano. Um modelo:
 
 ```
 Título: Mc 1,43

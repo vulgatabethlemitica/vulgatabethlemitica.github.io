@@ -1,5 +1,5 @@
 (function(){
-var h=document.documentElement,D=document,R='https://github.com/vulgata-bethlemitica/vulgata-bethlemitica/issues/new';
+var h=document.documentElement,D=document,R='https://github.com/vulgatabethlemitica/vulgatabethlemitica.github.io/issues/new';
 D.addEventListener('click',function(e){D.querySelectorAll('details.m[open]').forEach(function(d){if(!d.contains(e.target))d.open=false})});
 D.addEventListener('keydown',function(e){if(e.key==='Escape')D.querySelectorAll('details.m[open]').forEach(function(d){d.open=false;d.querySelector('summary').focus()})});
 var txt=D.getElementById('txt');if(!txt)return;
