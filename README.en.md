@@ -14,7 +14,8 @@ The **Vulgata Bethlemitica** updates the **Sixto-Clementine Vulgate (1592)** fol
 
 * **Foundation for vernacular translations:** In addition to serving as the base text for the Brazilian project [**A Vernácula**](https://github.com/), it provides a single, free Latin text that any publisher or translation team can use to translate the Bible according to the criteria recommended by the Church — whether for free, independent study and private-reading initiatives, or to subsequently submit their edition to seek an official *Imprimatur* (which is highly recommended and indispensable for any public use in the Church).
 
-* **For the full methodology, book-by-book rules, audit tables, and academic references:** read the founding document [**`Project-Vulgata-Bethlemitica.en.md`**](./Project-Vulgata-Bethlemitica.en.md).
+* **For the full methodology, book-by-book rules, audit tables, and academic references:** read the founding document [**`Project-Vulgata-Bethlemitica.en.md`**](./projeto_vulgata_bethlemitica.md).
+
 
 ## Primary Sources
 
