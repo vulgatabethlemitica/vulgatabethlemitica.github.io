@@ -14,7 +14,7 @@ La **Vulgata Bethlemitica** aggiorna la **Vulgata Sisto-Clementina (1592)** segu
 
 * **Base per traduzioni vernacolari:** Oltre a servire come testo base per il progetto brasiliano [**A Vernácula**](https://github.com/), funge da base latina unica e libera che qualsiasi editore o gruppo può utilizzare per tradurre la Bibbia secondo i criteri raccomandati dalla Chiesa — sia per iniziative libere e indipendenti di studio e lettura privata, sia per sottoporre successivamente la propria edizione alla richiesta di *Imprimatur* ufficiale (scelta vivamente raccomandata e indispensabile per qualsiasi uso pubblico nella Chiesa).
 
-* **Per il metodo completo, le regole per ciascun libro, le tabelle di verifica e i riferimenti accademici:** leggere il documento fondativo [**`Project-Vulgata-Bethlemitica.en.md`**](./Project-Vulgata-Bethlemitica.en.md).
+* **Per il metodo completo, le regole per ciascun libro, le tabelle di verifica e i riferimenti accademici:** leggere il documento fondativo [**`Project-Vulgata-Bethlemitica.en.md`**](./projeto_vulgata_bethlemitica.md).
 
 ## Fonti Principali
 
