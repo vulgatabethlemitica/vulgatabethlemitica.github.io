@@ -54,7 +54,7 @@ Toda leitura que entra na **Vulgata Bethlemitica** precisa ser sustentada por um
 
 | Papel na base | Equivalente usado na *Nova Vulgata* | Fonte Livre da *Vulgata Bethlemitica* | 
 | ----- | ----- | ----- | 
-| **Latim de partida** | Vulgata crítica de Stuttgart (Weber, 1969) | **Vulgata Sixto-Clementina (1592)** (transcrição digital *VulSearch*, de Michael Tweedale — *licença ainda pendente de confirmação*). No NT, apoio da **Vulgata de Oxford** (Wordsworth e White, 1911). | 
+| **Latim de partida** | Vulgata crítica de Stuttgart (Weber, 1969) | **Vulgata Sixto-Clementina (1592)** (transcrição digital *VulSearch*, de Michael Tweedale, colocada em domínio público pelo editor). No NT, apoio da **Vulgata de Oxford** (Wordsworth e White, 1911). | 
 | **Latim antigo (*Vetus Latina*)** | Códices Vercellense (Tobias) e Bernense (Judite); versões de Lyon e Ambrosiana (Macabeus) | **Sabatier (1743)** em Tobias, Judite, acréscimos de Ester e 1 Macabeus 1–13; **Peyron (1824)** em 2 Macabeus, quando obtidos. | 
 | **Hebraico e aramaico** | *Biblia Hebraica Stuttgartensia* | **Códice de Leningrado (1008)**, na transcrição aberta UXLC (`tanach.us`). | 
 | **Septuaginta e deuterocanônicos** | Rahlfs (1962) e, em Macabeus, Kappler e Hanhart (1959/1967) | **Swete**, na transcrição aberta OpenLXX (CC0). Os acréscimos de Daniel vêm do volume 3 de Swete, no texto de Teodocião. | 
@@ -73,9 +73,12 @@ Toda leitura que entra na **Vulgata Bethlemitica** precisa ser sustentada por um
 
 3. **Hierarquia de correção:** Quando uma correção é necessária, as palavras vêm, nesta ordem:
    * (a) do próprio texto de partida sem o que sobra;
-   * (b) de outro testemunho latino livre (*Vetus Latina*/Oxford);
+   * (b) de outro testemunho latino antigo livre (*Vetus Latina*, São Jerônimo, Códice Amiatino) ou da Vulgata de Oxford;
    * (c) de expressões da própria Clementina;
-   * (d) em último caso, de uma frase latina nova escrita a partir do original (marcada como **provisória** até a revisão de alguém que domine latim).
+   * (d) só no Antigo Testamento, de uma tradução latina livre do século XIX feita do hebraico (Field, 1875; Knabenbauer, 1886; e Hummelauer, 1888), que fornece palavras e nunca decide a leitura;
+   * (e) em último caso, de uma frase latina nova escrita a partir do original.
+
+   As correções que não vêm prontas de (b) ficam **provisórias** até a revisão de alguém que domine latim.
 
 4. **Formatação padrão *Nova Vulgata*:** Seguindo a recomendação da instrução *Liturgiam authenticam* (2001), n. 37 (que trata das traduções litúrgicas, mas oferece um padrão editorial unificado):
    * **Ordem dos livros:** a da *Nova Vulgata*, de Gênesis a Apocalipse (1 e 2 Macabeus ficam após Malaquias).
@@ -84,13 +87,15 @@ Toda leitura que entra na **Vulgata Bethlemitica** precisa ser sustentada por um
    * **Letras:** apenas onde a *Nova Vulgata* as usa, como nos acréscimos de Ester.
    * **Versículos retirados (32 no total):** o número permanece no corpo do texto, sem texto, e o versículo vai para a nota. São **16 no Novo Testamento, 14 no Eclesiástico e 2 em Ezequiel**.
 
-5. **Conferência obrigatória de estrutura:** Antes de dar qualquer livro por concluído, sua numeração deve ser validada contra o arquivo `estrutura-nova-vulgata.csv` (que contém apenas a ordem e os números, sem o texto latino da *Nova Vulgata*).
+5. **Conferência obrigatória de estrutura:** Antes de dar qualquer livro por concluído, sua numeração deve ser validada contra o arquivo `structure-nova-vulgata.csv` (que contém apenas a ordem e os números, sem o texto latino da *Nova Vulgata*).
 
 ## 7. Regras por Grupo de Livros
 
+> Este é o resumo. As regras completas, com os casos especiais e a explicação de cada coluna das tabelas, estão em [`METODO.md`](./METODO.md).
+
 Assim como nos *Praenotanda*, um único critério não serve para toda a Bíblia — cada grupo de livros exige uma regra específica:
 
-* **Regra geral — Pentateuco, Históricos, parte dos Sapienciais e Profetas:** O latim da Clementina permanece sempre que traduz com fidelidade o sentido do original. Quando diverge, corrige-se pelo hebraico ou aramaico (Códice de Leningrado), com apoio na Septuaginta e nas versões antigas. *(Nota de transparência: os Praenotanda não estabelecem regra própria para Josué a Neemias nem para Jó, Provérbios, Eclesiastes, Cântico e Daniel; aplicar-lhes a regra geral é uma proposta deste projeto.)* **Sabedoria**, escrita em grego, segue o grego.
+* **Regra geral — Pentateuco, Históricos, parte dos Sapienciais e Profetas:** O latim da Clementina permanece sempre que traduz com fidelidade o sentido do original. Quando diverge, corrige-se pelo hebraico ou aramaico (Códice de Leningrado), com apoio na Septuaginta e nas versões antigas. Se o sentido da *Nova Vulgata* cabe no hebraico, mesmo em leitura discutida, ele é seguido. Se só uma versão antiga livre o traz, também é seguido, com nota ao leitor. Se nenhuma fonte livre o traz, a Clementina fica, com a marca `"sem equivalente livre"`. *(Nota de transparência: os Praenotanda não estabelecem regra própria para Josué a Neemias nem para Jó, Provérbios, Eclesiastes, Cântico e Daniel; aplicar-lhes a regra geral é uma proposta deste projeto.)* **Sabedoria**, escrita em grego, segue o grego.
 
 * **Profetas:** Os trechos mais corrompidos concentram-se no fim de Ezequiel e em Oseias, Miqueias, Habacuc e Zacarias. **Qumran** pesa apenas em **Isaías** e **Habacuc** (`1,11.17; 2,5.6.16`) e serve somente para consulta: a leitura entra quando outra fonte livre também a traz. Em **Baruc 6,71**, a *Nova Vulgata* adota uma emenda baseada em um provável original semítico.
 
@@ -116,11 +121,13 @@ Assim como nos *Praenotanda*, um único critério não serve para toda a Bíblia
 
 ### Transparência e Tabelas de Auditoria
 
-Em todos os livros, o projeto registra **de onde vem o latim, que testemunha sustenta a leitura e por que o texto mudou**. No Novo Testamento, a tabela de cada livro mostra lado a lado:
+Em todos os livros, o projeto registra **de onde vem o latim, que testemunha sustenta a leitura e por que o texto mudou**. A tabela de cada livro mostra lado a lado:
 
-1. O grego de **Tischendorf**;
-2. As diferenças de **Westcott-Hort**;
-3. Uma coluna própria para o texto do **SBLGNT**.
+1. O latim de partida e o nosso texto;
+2. O original dos versículos que mudaram (no Novo Testamento, o grego de **Tischendorf**; quando quem decide é **Westcott-Hort** ou o **SBLGNT**, também o texto dessa edição);
+3. A testemunha, a origem das palavras, o motivo e as notas.
+
+Os textos completos nas línguas originais estão em [`base-texts/`](./base-texts/README.md).
 
 Isso impede decisões silenciosas e permite que qualquer estudioso confira o raciocínio adotado.
 
@@ -141,12 +148,14 @@ A **Vulgata Bethlemitica** é feita para ser construída em comunidade. Você po
 
 * **Latinistas e filólogos:** Revisar formulações latinas marcadas como *provisórias*, validar a concordância estilística com a tradição jeronimiana e auditar o uso de Sabatier/Peyron.
 * **Especialistas em grego, hebraico e aramaico:** Conferir o alinhamento verso a verso com o Códice de Leningrado, OpenLXX (Swete), Westcott-Hort, Tischendorf e SBLGNT.
-* **Desenvolvedores e entusiastas de dados abertos:** Ajudar na estruturação de arquivos CSV/XML/USFM, scripts de validação contra o `estrutura-nova-vulgata.csv` e manutenção do site e ferramentas de comparação.
+* **Desenvolvedores e entusiastas de dados abertos:** Ajudar na estruturação de arquivos CSV/XML/USFM, scripts de validação contra o `structure-nova-vulgata.csv` e manutenção do site e ferramentas de comparação.
 * **Leitores atentos e revisores:** Apontar erros de digitação, divergências de numeração ou notas incompletas através das *issues* e canais públicos do repositório.
 
 ## 10. Licença
 
-O texto da **Vulgata Bethlemitica** é disponibilizado sob **Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**. Você é livre para copiar, distribuir, estudar, adaptar e reutilizar o texto — inclusive para novas traduções em qualquer idioma por qualquer editora ou iniciativa independente — desde que mantenha os créditos ao projeto e às fontes abertas utilizadas (especialmente ao SBLGNT quando aplicável) e indique claramente quaisquer modificações. *(A restrição ao uso litúrgico, catequético, missionário, paroquial ou em eventos religiosos expressa uma orientação disciplinar deste projeto em respeito ao Cânon 825 §1, não uma limitação jurídica adicionada à licença CC BY 4.0.)* Versões alteradas por terceiros devem adotar outro nome.
+O trabalho próprio do projeto é licenciado sob **Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**: as correções redigidas por nós, as notas, as tabelas de auditoria e a organização. A licença não se aplica aos textos antigos em domínio público, que continuam livres para todos. Você é livre para copiar, distribuir, estudar, adaptar e reutilizar o texto — inclusive para novas traduções em qualquer idioma por qualquer editora ou iniciativa independente — desde que mantenha os créditos ao projeto e às fontes abertas utilizadas (especialmente ao SBLGNT quando aplicável) e indique claramente quaisquer modificações. *(A restrição ao uso litúrgico, catequético, missionário, paroquial ou em eventos religiosos expressa uma orientação disciplinar deste projeto em respeito ao Cânon 825 §1, não uma limitação jurídica adicionada à licença CC BY 4.0.)* Versões alteradas por terceiros devem adotar outro nome.
+
+**Latim de partida:** *Biblia Sacra juxta Vulgatam Clementinam*, edição eletrônica de Michael Tweedale e colaboradores (Londres, 2005), [colocada em domínio público pelo editor](https://tohdee.github.io/Ynnn-Src/Y401-Vlg.pdf). O projeto modificou o texto; cada mudança está registrada nas tabelas de auditoria.
 
 ## 11. Referências Acadêmicas Selecionadas
 

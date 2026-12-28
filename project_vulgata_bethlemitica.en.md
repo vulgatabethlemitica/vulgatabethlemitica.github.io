@@ -75,9 +75,12 @@ Every reading that enters the **Vulgata Bethlemitica** must be supported by a so
 
 3. **Hierarchy of correction:** When a correction is necessary, the words come, in this order:
    * (a) from the base text itself, without what is superfluous;
-   * (b) from another free Latin witness (*Vetus Latina*/Oxford);
+   * (b) from another free ancient Latin witness (*Vetus Latina*, Saint Jerome, Codex Amiatinus) or from the Oxford Vulgate;
    * (c) from expressions found in the Clementine itself;
-   * (d) as a last resort, from a new Latin phrase written from the original (marked as **provisional** until reviewed by someone proficient in Latin).
+   * (d) in the Old Testament only, from a free 19th-century Latin translation made from the Hebrew (Field, 1875; Knabenbauer, 1886; and Hummelauer, 1888), which supplies words and never decides the reading;
+   * (e) as a last resort, from a new Latin phrase written from the original.
+
+   Corrections that do not come ready-made from (b) are **provisional** until reviewed by someone proficient in Latin.
 
 4. ***Nova Vulgata* standard formatting:** Following the recommendation of the instruction *Liturgiam authenticam* (2001), no. 37 (which concerns liturgical translations but offers a unified editorial standard):
    * **Order of the books:** that of the *Nova Vulgata*, from Genesis to the Apocalypse (1 and 2 Maccabees come after Malachi).
@@ -86,13 +89,15 @@ Every reading that enters the **Vulgata Bethlemitica** must be supported by a so
    * **Letters:** only where the *Nova Vulgata* uses them, as in the additions to Esther.
    * **Removed verses (32 in total):** the number remains in the body of the text, without text, and the verse moves to a note. There are **16 in the New Testament, 14 in Ecclesiasticus, and 2 in Ezekiel**.
 
-5. **Mandatory structure check:** Before any book is considered complete, its numbering must be validated against the file `estrutura-nova-vulgata.csv` (which contains only the order and the numbers, without the Latin text of the *Nova Vulgata*).
+5. **Mandatory structure check:** Before any book is considered complete, its numbering must be validated against the file `structure-nova-vulgata.csv` (which contains only the order and the numbers, without the Latin text of the *Nova Vulgata*).
 
 ## 7. Rules by Group of Books
 
+> This is the summary. The full rules, with the special cases and an explanation of every column of the tables, are in [`METHOD.en.md`](./METHOD.en.md).
+
 As in the *Praenotanda*, a single criterion does not serve the whole Bible — each group of books requires its own rule:
 
-* **General rule — Pentateuch, Historical Books, part of the Wisdom Books, and Prophets:** The Latin of the Clementine remains whenever it faithfully conveys the meaning of the original. When it diverges, it is corrected from the Hebrew or Aramaic (Leningrad Codex), with support from the Septuagint and the ancient versions. *(Transparency note: the Praenotanda set no specific rule for Joshua through Nehemiah, nor for Job, Proverbs, Ecclesiastes, the Song of Songs, and Daniel; applying the general rule to them is a proposal of this project.)* **Wisdom**, written in Greek, follows the Greek.
+* **General rule — Pentateuch, Historical Books, part of the Wisdom Books, and Prophets:** The Latin of the Clementine remains whenever it faithfully conveys the meaning of the original. When it diverges, it is corrected from the Hebrew or Aramaic (Leningrad Codex), with support from the Septuagint and the ancient versions. If the meaning of the *Nova Vulgata* fits the Hebrew, even in a disputed reading, it is followed. If only a free ancient version has it, it is also followed, with a reader's note. If no free source has it, the Clementine remains, marked `"sem equivalente livre"` (no free equivalent). *(Transparency note: the Praenotanda set no specific rule for Joshua through Nehemiah, nor for Job, Proverbs, Ecclesiastes, the Song of Songs, and Daniel; applying the general rule to them is a proposal of this project.)* **Wisdom**, written in Greek, follows the Greek.
 
 * **Prophets:** The most corrupted passages are concentrated at the end of Ezekiel and in Hosea, Micah, Habakkuk, and Zechariah. **Qumran** carries weight only in **Isaiah** and **Habakkuk** (`1:11, 17; 2:5, 6, 16`) and serves for consultation only: a reading enters when another free source also has it. In **Baruch 6:71**, the *Nova Vulgata* adopts an emendation based on a probable Semitic original.
 
@@ -118,11 +123,13 @@ As in the *Praenotanda*, a single criterion does not serve the whole Bible — e
 
 ### Transparency and Audit Tables
 
-In every book, the project records **where the Latin comes from, which witness supports the reading, and why the text changed**. In the New Testament, the table for each book shows side by side:
+In every book, the project records **where the Latin comes from, which witness supports the reading, and why the text changed**. The table for each book shows side by side:
 
-1. **Tischendorf**'s Greek;
-2. The differences in **Westcott-Hort**;
-3. A separate column for the text of the **SBLGNT**.
+1. The starting Latin and our text;
+2. The original of the verses that changed (in the New Testament, **Tischendorf**'s Greek; when **Westcott-Hort** or the **SBLGNT** decides, the text of that edition as well);
+3. The witness, the source of the words, the reason, and the notes.
+
+The complete texts in the original languages are in [`base-texts/`](./base-texts/README.en.md).
 
 This prevents silent decisions and allows any scholar to check the reasoning adopted.
 
@@ -143,7 +150,7 @@ The **Vulgata Bethlemitica** is made to be built in community. You can contribut
 
 * **Latinists and philologists:** Review Latin wording marked as *provisional*, validate its stylistic agreement with the Jeromian tradition, and audit the use of Sabatier/Peyron.
 * **Specialists in Greek, Hebrew, and Aramaic:** Check the verse-by-verse alignment against the Leningrad Codex, OpenLXX (Swete), Westcott-Hort, Tischendorf, and the SBLGNT.
-* **Developers and open-data enthusiasts:** Help with structuring CSV/XML/USFM files, writing validation scripts against `estrutura-nova-vulgata.csv`, and maintaining the website and comparison tools.
+* **Developers and open-data enthusiasts:** Help with structuring CSV/XML/USFM files, writing validation scripts against `structure-nova-vulgata.csv`, and maintaining the website and comparison tools.
 * **Attentive readers and proofreaders:** Point out typos, numbering discrepancies, or incomplete notes through the repository's *issues* and public channels.
 
 ## 10. License
