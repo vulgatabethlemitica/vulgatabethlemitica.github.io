@@ -1,6 +1,6 @@
 # Vulgata Bethlemitica
 
-**An Open, Living, and Auditable Latin Edition of Sacred Scripture**
+**An Open, Living, and Auditable Latin Edition of the Bible**
 
 *Continuing the work of Bethlehem: faithful to Tradition, rooted in the originals, and free to circulate.*
 

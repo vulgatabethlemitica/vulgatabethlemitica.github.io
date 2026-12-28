@@ -4,7 +4,7 @@
 
 # Vulgata Bethlemitica
 
-**An open, living, and auditable Latin edition of Sacred Scripture.**
+**An open, living, and auditable Latin edition of the Bible.**
 
 *Continuing the work of Bethlehem: faithful to Tradition, rooted in the originals, and free to circulate.*
 

@@ -4,7 +4,7 @@
 
 # Vulgata Bethlemitica
 
-**Uma edição latina aberta, viva e auditável da Sagrada Escritura.**
+**Uma edição latina aberta, viva e auditável da Bíblia.**
 
 *Continuando o trabalho de Belém: fiel à Tradição, enraizada nos originais e livre para circular.*
 

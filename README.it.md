@@ -4,7 +4,7 @@
 
 # Vulgata Bethlemitica
 
-**Un'edizione latina aperta, viva e verificabile della Sacra Scrittura.**
+**Un'edizione latina aperta, viva e verificabile della Bibbia.**
 
 *Continuando l'opera di Betlemme: fedele alla Tradizione, radicata negli originali e libera di circolare.*
 
