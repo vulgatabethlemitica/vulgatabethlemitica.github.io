@@ -12,7 +12,7 @@
 
 A **Vulgata Bethlemitica** atualiza a **Vulgata Sixto-Clementina (1592)** seguindo o mesmo método crítico descrito nos *Praenotanda* da *Nova Vulgata*, mas apoiando cada leitura exclusivamente em **fontes em domínio público ou de licença aberta** (sem copiar o texto latino protegido da *Nova Vulgata*).
 
-* **Base para traduções vernáculas:** Além de servir de texto-base para o projeto brasileiro [**A Vernácula**](https://github.com/), funciona como uma base latina única e livre que qualquer editora ou equipe pode usar para traduzir a Bíblia segundo os critérios recomendados pela Igreja — seja para iniciativas livres e independentes de estudo e leitura particular, seja para depois submeter sua edição ao pedido de *Imprimatur* oficial (algo altamente recomendável e indispensável para qualquer uso público na Igreja).
+* **Base para traduções vernáculas:** Além de servir de texto-base para o projeto brasileiro **A Vernácula**, funciona como uma base latina única e livre que qualquer editora ou equipe pode usar para traduzir a Bíblia segundo os critérios recomendados pela Igreja — seja para iniciativas livres e independentes de estudo e leitura particular, seja para depois submeter sua edição ao pedido de *Imprimatur* oficial (algo altamente recomendável e indispensável para qualquer uso público na Igreja).
 
 * **Para o método completo, regras por livro, tabelas de auditoria e referências acadêmicas:** leia o documento fundador [**`projeto_vulgata_bethlemitica.md`**](./projeto_vulgata_bethlemitica.md).
 
@@ -20,8 +20,8 @@ A **Vulgata Bethlemitica** atualiza a **Vulgata Sixto-Clementina (1592)** seguin
 
 | Função | Fonte Livre / Aberta | 
 | ----- | ----- | 
-| **Latim de partida** | Vulgata Sixto-Clementina (1592) — transcrição *VulSearch* *(licença a confirmar)*; apoio da Vulgata de Oxford (1911) no NT | 
-| **Latim antigo (*Vetus Latina*)** | Sabatier (1743) e Peyron (1824) | 
+| **Latim de partida** | Vulgata Sixto-Clementina (1592) — transcrição *VulSearch* (domínio público); apoio da Vulgata de Oxford (1911) no NT | 
+| **Latim antigo (*Vetus Latina*)** | Sabatier (1743) e Peyron (1824), quando obtido | 
 | **Hebraico e Aramaico** | Códice de Leningrado (1008) via UXLC (`tanach.us`) | 
 | **Septuaginta e Deuterocanônicos** | Swete via OpenLXX (CC0) | 
 | **Grego do Novo Testamento** | Westcott-Hort (1881), Tischendorf (8ª ed.) e [SBLGNT (2010)](https://github.com/LogosBible/SBLGNT) (CC BY 4.0) | 
@@ -49,7 +49,9 @@ Você pode ajudar abrindo uma *Issue* ou *Pull Request* conforme sua área:
 
 ## Licença e Créditos
 
-O texto da **Vulgata Bethlemitica** é licenciado sob [**Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**](https://creativecommons.org/licenses/by/4.0/). Você pode copiar, distribuir, traduzir e adaptar livremente, desde que dê os devidos créditos e indique alterações (versões modificadas devem usar outro nome). *(A restrição a usos litúrgicos, catequéticos e pastorais é uma orientação disciplinar em respeito ao Cânon 825 §1, não uma limitação jurídica da licença.)*
+O trabalho próprio do projeto é licenciado sob [**Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**](https://creativecommons.org/licenses/by/4.0/): as correções redigidas por nós, as notas, as tabelas de auditoria e a organização. A licença não se aplica aos textos antigos em domínio público, que continuam livres para todos. Você pode copiar, distribuir, traduzir e adaptar livremente, desde que dê os devidos créditos e indique alterações (versões modificadas devem usar outro nome). *(A restrição a usos litúrgicos, catequéticos e pastorais é uma orientação disciplinar em respeito ao Cânon 825 §1, não uma limitação jurídica da licença.)*
+
+**Latim de partida:** *Biblia Sacra juxta Vulgatam Clementinam*, edição eletrônica de Michael Tweedale e colaboradores (Londres, 2005), [colocada em domínio público pelo editor](https://tohdee.github.io/Ynnn-Src/Y401-Vlg.pdf). O projeto modificou o texto; cada mudança está registrada nas tabelas de auditoria.
 
 **Crédito obrigatório do SBLGNT:**
 
