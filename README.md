@@ -14,7 +14,7 @@ A **Vulgata Bethlemitica** atualiza a **Vulgata Sixto-Clementina (1592)** seguin
 
 * **Base para traduções vernáculas:** Além de servir de texto-base para o projeto brasileiro [**A Vernácula**](https://github.com/), funciona como uma base latina única e livre que qualquer editora ou equipe pode usar para traduzir a Bíblia segundo os critérios recomendados pela Igreja — seja para iniciativas livres e independentes de estudo e leitura particular, seja para depois submeter sua edição ao pedido de *Imprimatur* oficial (algo altamente recomendável e indispensável para qualquer uso público na Igreja).
 
-* **Para o método completo, regras por livro, tabelas de auditoria e referências acadêmicas:** leia o documento fundador [**`Projeto-Vulgata-Bethlemitica.md`**](./Projeto-Vulgata-Bethlemitica.md).
+* **Para o método completo, regras por livro, tabelas de auditoria e referências acadêmicas:** leia o documento fundador [**`projeto_vulgata_bethlemitica.md`**](./projeto_vulgata_bethlemitica.md).
 
 ## Fontes Principais
 
