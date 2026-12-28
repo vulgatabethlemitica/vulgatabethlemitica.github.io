@@ -2,7 +2,7 @@
   <img src="./images/emblem-vulgata-bethlemitica.png" alt="Marca da Vulgata Bethlemitica" width="300">
 </p>
 
-# Vulgata Bethlemitica
+# Vulgata Bethlemitica 
 
 **Uma edição latina aberta, viva e auditável da Bíblia.**
 
